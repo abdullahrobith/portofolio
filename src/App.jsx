@@ -444,7 +444,7 @@ function App() {
 
           {/* GitHub */}
           <a
-            href="https://github.com/username"
+            href="https://github.com/abdullahrobith"
             target="_blank"
             rel="noopener noreferrer"
             className="group bg-white rounded-[28px] p-7 border border-black/5 hover:-translate-y-1 transition"
