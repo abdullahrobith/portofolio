@@ -176,11 +176,10 @@ Fitur Utama:
     `,
     technologies: [
       "Flutter",
+      "Python",
       "Big Data",
-      "Machine Learning",
       "REST API",
       "Speech Recognition",
-      "Cloud Computing",
     ],
     youtube: "",
     images: [],
@@ -217,16 +216,16 @@ Fitur Utama:
               Projects
             </a>
 
+            <a href="#certificates" className="hover:text-black transition">
+              Certificates
+            </a>
+
             <a href="#gallery" className="hover:text-black transition">
               Gallery
             </a>
 
             <a href="#skills" className="hover:text-black transition">
               Skills
-            </a>
-
-            <a href="#certificates" className="hover:text-black transition">
-              Certificates
             </a>
 
             <a href="#contact" className="hover:text-black transition">
@@ -394,6 +393,7 @@ Fitur Utama:
         </div>
       </section>
 
+      {/* Projects */}
       <section
         id="projects"
         className="max-w-6xl mx-auto px-6 py-28 border-t border-black/5"
@@ -437,6 +437,44 @@ Fitur Utama:
         </div>
       </section>
 
+      {/* Certificates */}
+      <section
+        id="certificates"
+        className="max-w-5xl mx-auto px-6 py-28 border-t border-black/5"
+      >
+        <div className="mb-14">
+          <p className="uppercase tracking-[0.25em] text-xs text-black/35 mb-4">
+            Certificates
+          </p>
+
+          <h2 className="text-4xl md:text-5xl serif leading-[1.1] tracking-tight">
+            Learning,
+            <br />
+            certifications,
+            <br />
+            and achievements.
+          </h2>
+        </div>
+
+        <div className="bg-white rounded-[32px] p-10 border border-black/5">
+          <p className="text-lg leading-relaxed text-black/65 max-w-2xl">
+            Kumpulan sertifikat pelatihan, workshop, seminar, kompetisi,
+            dan kegiatan pengembangan diri yang telah saya ikuti selama
+            perkuliahan dan pengembangan karier.
+          </p>
+
+          <a
+            href="https://drive.google.com/drive/folders/13G3OeM1glrJO9RCEcvUtqbkEekqxp6kR?usp=sharing"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-3 mt-10 bg-black text-white px-7 py-3 rounded-full hover:opacity-90 transition"
+          >
+            View Certificates →
+          </a>
+        </div>
+      </section>
+
+
       {/* Gallery */}
       <section
         id="gallery"
@@ -478,43 +516,6 @@ Fitur Utama:
               </div>
             </div>
           ))}
-        </div>
-      </section>
-
-      {/* Certificates */}
-      <section
-        id="certificates"
-        className="max-w-5xl mx-auto px-6 py-28 border-t border-black/5"
-      >
-        <div className="mb-14">
-          <p className="uppercase tracking-[0.25em] text-xs text-black/35 mb-4">
-            Certificates
-          </p>
-
-          <h2 className="text-4xl md:text-5xl serif leading-[1.1] tracking-tight">
-            Learning,
-            <br />
-            certifications,
-            <br />
-            and achievements.
-          </h2>
-        </div>
-
-        <div className="bg-white rounded-[32px] p-10 border border-black/5">
-          <p className="text-lg leading-relaxed text-black/65 max-w-2xl">
-            Kumpulan sertifikat pelatihan, workshop, seminar, kompetisi,
-            dan kegiatan pengembangan diri yang telah saya ikuti selama
-            perkuliahan dan pengembangan karier.
-          </p>
-
-          <a
-            href="https://drive.google.com/drive/folders/13G3OeM1glrJO9RCEcvUtqbkEekqxp6kR?usp=sharing"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-3 mt-10 bg-black text-white px-7 py-3 rounded-full hover:opacity-90 transition"
-          >
-            View Certificates →
-          </a>
         </div>
       </section>
 
