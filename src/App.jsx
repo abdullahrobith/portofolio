@@ -6,8 +6,10 @@ import gallery3 from "./assets/gallery3.jpeg";
 import gallery4 from "./assets/gallery4.jpeg";
 import gallery5 from "./assets/gallery5.jpeg";
 import gallery6 from "./assets/gallery6.jpeg";
+import { useState } from "react";
 
 function App() {
+  const [selectedProject, setSelectedProject] = useState(null);
   const galleries = [
     {
       image: gallery1,
@@ -52,27 +54,139 @@ function App() {
     },
   ];
 
-  const skills = [
-    "Web Development",
-    "Mobile Development",
-    "Artificial Intelligence",
-    "UI/UX Design",
-    "Leadership",
-    "Public Speaking",
-    "Problem Solving",
-    "Critical Thinking",
-    "Team Collaboration",
-    "HTML",
-    "CSS",
-    "JavaScript",
-    "React",
-    "Python",
-    "Flask",
-    "MySQL",
-    "MongoDB",
-    "Git & GitHub",
-    "Figma",
-  ];
+  const technicalSkills = [
+  "Web Development",
+  "Mobile Development",
+  "Artificial Intelligence",
+  "UI/UX Design",
+  "HTML",
+  "CSS",
+  "JavaScript",
+  "React",
+  "Python",
+  "Java",
+  "Flutter",
+  "Flask",
+  "REST API",
+  "MySQL",
+  "MongoDB",
+  "Git & GitHub",
+  "Figma",
+];
+
+const professionalSkills = [
+  "Leadership",
+  "Public Speaking",
+  "Project Management",
+  "Team Collaboration",
+  "Problem Solving",
+  "Critical Thinking",
+  "Time Management",
+  "Event Management",
+  "Decision Making",
+];
+
+  const projects = [
+  {
+    title: "AI Konsultan Hukum",
+    year: "2025",
+    description: `
+AI Konsultan Hukum merupakan proyek pengembangan website berbasis Artificial Intelligence yang dibuat sebagai tugas mini project pada mata kuliah Pengantar Kecerdasan Buatan. Proyek ini dirancang untuk membantu masyarakat memperoleh informasi hukum Indonesia secara lebih mudah dan interaktif melalui teknologi AI.
+
+Sistem dibangun menggunakan Flask sebagai backend framework dan memanfaatkan kombinasi dataset Undang-Undang KUHP yang dikonversi ke format JSON serta integrasi Gemini API untuk menghasilkan jawaban yang lebih kontekstual.
+
+Untuk meningkatkan pengalaman pengguna, aplikasi dilengkapi karakter virtual 2D interaktif yang mampu memberikan respon suara secara real-time. Pengguna dapat mengajukan pertanyaan melalui suara maupun teks, kemudian sistem akan memberikan jawaban dalam bentuk teks dan suara sehingga interaksi terasa seperti sedang berbicara langsung dengan seorang konsultan hukum virtual.
+
+Fitur Utama:
+• Konsultasi Hukum Berbasis AI
+• Voice Input (Speech Recognition)
+• Text-to-Speech Response
+• Karakter Virtual 2D Interaktif
+• Integrasi Gemini API
+    `,
+    technologies: [
+      "Flask",
+      "Python",
+      "Gemini API",
+      "Speech Recognition",
+      "gTTS",
+      "JavaScript",
+      "Live2D Character",
+    ],
+    youtube: "https://www.youtube.com/embed/YXMsRBXekpQ",
+    images: [
+      "/projects/legal1.png",
+      "/projects/legal2.png",
+      "/projects/legal3.png",
+      "/projects/legal4.png",
+    ],
+  },
+
+  {
+    title: "SmartWaste Kids",
+    year: "2025",
+    description: `
+SmartWaste Kids merupakan aplikasi mobile edukasi lingkungan yang dikembangkan sebagai proyek capstone semester 5 oleh tim yang terdiri dari empat anggota. Proyek ini mengintegrasikan tujuh mata kuliah utama ke dalam satu solusi digital yang berfokus pada peningkatan kesadaran lingkungan bagi anak-anak dan remaja.
+
+Aplikasi ini menghadirkan pengalaman belajar yang interaktif melalui fitur pemindaian sampah berbasis AI, chatbot edukasi lingkungan, sistem gamifikasi, serta materi pembelajaran dalam bentuk video animasi.
+
+Melalui fitur klasifikasi sampah, pengguna dapat memindai objek sampah menggunakan kamera dan memperoleh informasi kategori sampah secara otomatis. Selain itu, sistem poin, level, dan leaderboard dirancang untuk meningkatkan motivasi pengguna dalam menerapkan kebiasaan menjaga lingkungan secara berkelanjutan.
+
+Fitur Utama:
+• Smart Waste Scanner
+• Klasifikasi Sampah Otomatis
+• Chatbot Edukasi Lingkungan
+• Sistem Poin dan Level
+• Leaderboard
+• Video Pembelajaran Interaktif
+    `,
+    technologies: [
+      "Flutter",
+      "Machine Learning",
+      "Firebase",
+      "REST API",
+    ],
+    youtube: "https://www.youtube.com/embed/pz3rFLyrY7E",
+    images: [],
+  },
+
+  {
+    title: "MindTrack",
+    year: "2026",
+    description: `
+MindTrack merupakan aplikasi mobile yang dikembangkan sebagai proyek capstone semester 6 dengan fokus pada deteksi dini dan pemantauan kondisi kesehatan mental pengguna melalui analisis aktivitas harian dan konsultasi berbasis Artificial Intelligence.
+
+Proyek ini dikembangkan oleh tim yang terdiri dari dua orang dan mengintegrasikan enam mata kuliah utama semester 6, yaitu Mobile Development, Keamanan Data dan Jaringan, Web Service, Penjaminan Mutu Perangkat Lunak, Big Data, serta Pemrograman Sistem Cerdas 2.
+
+Aplikasi ini dirancang untuk membantu pengguna memahami kondisi kesehatan mental mereka secara lebih terukur melalui kombinasi teknologi Artificial Intelligence, Speech Recognition, Big Data, dan layanan berbasis cloud.
+
+Pengguna dapat melakukan konsultasi menggunakan suara maupun teks. Sistem akan mengumpulkan informasi yang diperlukan, melakukan analisis kondisi kesehatan mental, menghasilkan skor kesehatan mental, serta memberikan rekomendasi aktivitas yang sesuai dengan kebutuhan pengguna.
+
+Selain itu, MindTrack menyediakan dashboard analitik yang menampilkan tren kesehatan mental, artikel edukatif, rekomendasi aktivitas, chatbot AI, serta riwayat perkembangan pengguna sehingga proses monitoring dapat dilakukan secara berkelanjutan.
+
+Fitur Utama:
+• Voice-Based Mental Health Consultation
+• Speech-to-Text Processing
+• Mental Health Scoring
+• AI Chatbot
+• Activity Recommendation System
+• Mental Health Dashboard
+• Google Trends Integration
+• Mental Health History Tracking
+    `,
+    technologies: [
+      "Flutter",
+      "Big Data",
+      "Machine Learning",
+      "REST API",
+      "Speech Recognition",
+      "Cloud Computing",
+    ],
+    youtube: "",
+    images: [],
+    status: "In Development",
+  },
+];
 
   return (
     <main className="bg-[#f4f1ea] text-[#111] overflow-x-hidden scroll-smooth">
@@ -97,6 +211,10 @@ function App() {
 
             <a href="#experience" className="hover:text-black transition">
               Experience
+            </a>
+
+            <a href="#projects" className="hover:text-black transition">
+              Projects
             </a>
 
             <a href="#gallery" className="hover:text-black transition">
@@ -276,6 +394,49 @@ function App() {
         </div>
       </section>
 
+      <section
+        id="projects"
+        className="max-w-6xl mx-auto px-6 py-28 border-t border-black/5"
+      >
+        <div className="mb-16">
+          <p className="uppercase tracking-[0.25em] text-xs text-black/35 mb-4">
+            Projects
+          </p>
+
+          <h2 className="text-4xl md:text-5xl serif leading-[1.1] tracking-tight">
+            Building ideas
+            <br />
+            into impactful
+            <br />
+            digital solutions.
+          </h2>
+        </div>
+
+        <div className="grid md:grid-cols-3 gap-6">
+          {projects.map((project, index) => (
+            <div
+              key={index}
+              onClick={() => setSelectedProject(project)}
+              className="bg-white rounded-[28px] p-8 border border-black/5 cursor-pointer hover:-translate-y-2 transition"
+            >
+              <p className="text-black/35 text-sm">{project.year}</p>
+
+              <h3 className="text-2xl mt-3">
+                {project.title}
+              </h3>
+
+              <p className="mt-4 text-black/60 text-sm leading-relaxed">
+                {project.description.substring(0, 120)}...
+              </p>
+
+              <button className="mt-6 text-black font-medium">
+                View Details →
+              </button>
+            </div>
+          ))}
+        </div>
+      </section>
+
       {/* Gallery */}
       <section
         id="gallery"
@@ -320,35 +481,6 @@ function App() {
         </div>
       </section>
 
-      {/* Skills */}
-      <section
-        id="skills"
-        className="max-w-5xl mx-auto px-6 py-28 border-t border-black/5"
-      >
-        <div className="mb-14">
-          <p className="uppercase tracking-[0.25em] text-xs text-black/35 mb-4">
-            Skills
-          </p>
-
-          <h2 className="text-4xl md:text-5xl serif leading-[1.1] tracking-tight">
-            Technical
-            <br />
-            and professional skills.
-          </h2>
-        </div>
-
-        <div className="flex flex-wrap gap-3">
-          {skills.map((skill, index) => (
-            <div
-              key={index}
-              className="px-5 py-2 rounded-full bg-white border border-black/5 text-sm hover:-translate-y-1 transition"
-            >
-              {skill}
-            </div>
-          ))}
-        </div>
-      </section>
-
       {/* Certificates */}
       <section
         id="certificates"
@@ -383,6 +515,60 @@ function App() {
           >
             View Certificates →
           </a>
+        </div>
+      </section>
+
+      {/* Skills */}
+      <section
+        id="skills"
+        className="max-w-5xl mx-auto px-6 py-28 border-t border-black/5"
+      >
+        <div className="mb-14">
+          <p className="uppercase tracking-[0.25em] text-xs text-black/35 mb-4">
+            Skills
+          </p>
+
+          <h2 className="text-4xl md:text-5xl serif leading-[1.1] tracking-tight">
+            Technical
+            <br />
+            and professional skills.
+          </h2>
+        </div>
+
+        {/* Technical Skills */}
+        <div className="mb-12">
+          <h3 className="text-2xl font-medium mb-6">
+            Technical Skills
+          </h3>
+
+          <div className="flex flex-wrap gap-3">
+            {technicalSkills.map((skill, index) => (
+              <div
+                key={index}
+                className="px-5 py-2 rounded-full bg-white border border-black/5 text-sm hover:-translate-y-1 transition"
+              >
+                {skill}
+              </div>
+            ))}
+          </div>
+        </div>
+
+        {/* Professional Skills */}
+        <div>
+          <h3 className="text-2xl font-medium mb-6">
+            Professional Skills
+          </h3>
+
+          <div className="flex flex-wrap gap-3">
+            {professionalSkills.map((skill, index) => (
+              <div
+                key={index}
+                className="px-5 py-2 rounded-full bg-white border border-black/5 text-sm hover:-translate-y-1 transition"
+              >
+                {skill}
+              </div>
+            ))}
+          </div>
         </div>
       </section>
 
@@ -491,6 +677,80 @@ function App() {
       <footer className="max-w-6xl mx-auto px-6 py-10 border-t border-black/5 text-sm text-black/35">
         ©Abdullah Robithul Hasan
       </footer>
+      {selectedProject && (
+        <div className="fixed inset-0 bg-black/60 z-[999] flex items-center justify-center p-4">
+          <div className="bg-white max-w-5xl w-full max-h-[90vh] overflow-y-auto rounded-[32px] p-8 relative">
+
+            <button
+              onClick={() => setSelectedProject(null)}
+              className="absolute top-6 right-6 text-2xl"
+            >
+              ✕
+            </button>
+
+            <h2 className="text-4xl mb-4">
+              {selectedProject.title}
+            </h2>
+
+            {selectedProject.status && (
+              <div className="inline-block px-4 py-2 bg-yellow-100 rounded-full mb-6">
+                {selectedProject.status}
+              </div>
+            )}
+
+            {selectedProject.youtube && (
+              <div className="aspect-video mb-8">
+                <iframe
+                  className="w-full h-full rounded-2xl"
+                  src={selectedProject.youtube}
+                  title={selectedProject.title}
+                  allowFullScreen
+                />
+              </div>
+            )}
+
+            <p className="text-lg text-black/70 leading-relaxed whitespace-pre-line">
+              {selectedProject.description}
+            </p>
+
+            <div className="mt-8">
+              <h3 className="text-2xl mb-4">
+                Technologies
+              </h3>
+
+              <div className="flex flex-wrap gap-3">
+                {selectedProject.technologies.map((tech, i) => (
+                  <span
+                    key={i}
+                    className="px-4 py-2 rounded-full bg-[#f4f1ea]"
+                  >
+                    {tech}
+                  </span>
+                ))}
+              </div>
+            </div>
+
+            {selectedProject.images.length > 0 && (
+              <div className="mt-10">
+                <h3 className="text-2xl mb-4">
+                  Screenshots
+                </h3>
+
+                <div className="grid md:grid-cols-2 gap-4">
+                  {selectedProject.images.map((img, i) => (
+                    <img
+                      key={i}
+                      src={img}
+                      alt=""
+                      className="rounded-2xl"
+                    />
+                  ))}
+                </div>
+              </div>
+            )}
+          </div>
+        </div>
+      )}
     </main>
   );
 }
