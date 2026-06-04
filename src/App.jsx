@@ -228,7 +228,7 @@ Fitur Utama:
               Skills
             </a>
 
-            <a href="#contact" className="hover:text-black transition">
+            <a href="#footer" className="hover:text-black transition">
               Contact
             </a>
           </div>
@@ -261,14 +261,14 @@ Fitur Utama:
 
             <div className="mt-10 flex flex-wrap gap-4">
               <a
-                href="#contact"
+                href="#footer"
                 className="bg-black text-white px-7 py-3 rounded-full hover:opacity-90 transition"
               >
                 Contact Me
               </a>
 
               <a
-                href="https://drive.google.com/file/d/1CzrUaqGOY2OuLMIMbwEQ6bmtE6BndZiV/view?usp=sharing"
+                href="https://drive.google.com/file/d/1Q9q13ob_lG_B5t1J5ffBZoaD4fAPMac8/view?usp=sharing"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="border border-black/10 px-7 py-3 rounded-full hover:bg-black hover:text-white transition"
@@ -573,110 +573,59 @@ Fitur Utama:
         </div>
       </section>
 
-      {/* Contact */}
-      <section
-        id="contact"
-        className="max-w-5xl mx-auto px-6 py-28 border-t border-black/5"
-      >
-        <h2 className="text-5xl md:text-6xl serif leading-[1.05] tracking-tight max-w-4xl">
-          Let’s create meaningful digital experiences together.
-        </h2>
+      {/* Footer */}
+      <footer 
+      id="footer"
+      className="border-t border-black/5 mt-20">
+        <div className="max-w-6xl mx-auto px-6 py-12">
 
-        <div className="mt-14 grid md:grid-cols-2 gap-6">
-          {/* Email */}
-          <a
-            href="mailto:abdullahrobith5@gmail.com"
-            className="group bg-white rounded-[28px] p-7 border border-black/5 hover:-translate-y-1 transition"
-          >
-            <div className="w-12 h-12 rounded-2xl bg-[#f4f1ea] flex items-center justify-center text-xl">
-              ✉
+          <div className="flex flex-col md:flex-row md:justify-between gap-10">
+
+            <div>
+              <h3 className="text-2xl serif">
+                Abdullah Robithul Hasan
+              </h3>
+
+              <p className="mt-3 text-black/55 max-w-md">
+                Informatics Engineering Student passionate about
+                Web Development, Mobile Development, Artificial
+                Intelligence, UI/UX Design, and Digital Innovation.
+              </p>
             </div>
 
-            <p className="mt-6 text-sm text-black/35 uppercase tracking-[0.2em]">
-              Email
-            </p>
+            <div className="grid sm:grid-cols-2 gap-x-12 gap-y-5 text-sm">
 
-            <h3 className="mt-2 text-xl">
-              abdullahrobith5@gmail.com
-            </h3>
+              <a
+                href="mailto:abdullahrobith5@gmail.com"
+                className="hover:text-black/100 text-black/55 transition"
+              >
+                ✉ abdullahrobith5@gmail.com
+              </a>
 
-            <p className="mt-3 text-black/45 text-sm">
-              Contact me for collaboration or internship opportunities.
-            </p>
-          </a>
+              <a
+                href="https://github.com/abdullahrobith"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hover:text-black/100 text-black/55 transition"
+              >
+                ◉ github.com/abdullahrobith
+              </a>
 
-          {/* Instagram */}
-          <a
-            href="https://instagram.com/abdlrh._"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="group bg-white rounded-[28px] p-7 border border-black/5 hover:-translate-y-1 transition"
-          >
-            <div className="w-12 h-12 rounded-2xl bg-[#f4f1ea] flex items-center justify-center text-xl">
-              ◎
+              <a
+                href="https://instagram.com/abdlrh._"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hover:text-black/100 text-black/55 transition"
+              >
+                ◎ @abdlrh._
+              </a>
+
+              <p className="text-black/55">
+                ⌂ Tegal, Central Java, Indonesia
+              </p>
             </div>
-
-            <p className="mt-6 text-sm text-black/35 uppercase tracking-[0.2em]">
-              Instagram
-            </p>
-
-            <h3 className="mt-2 text-xl">
-              @abdlrh._
-            </h3>
-
-            <p className="mt-3 text-black/45 text-sm">
-              Daily activities, projects, and campus experiences.
-            </p>
-          </a>
-
-          {/* GitHub */}
-          <a
-            href="https://github.com/abdullahrobith"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="group bg-white rounded-[28px] p-7 border border-black/5 hover:-translate-y-1 transition"
-          >
-            <div className="w-12 h-12 rounded-2xl bg-[#f4f1ea] flex items-center justify-center text-xl">
-              ◉
-            </div>
-
-            <p className="mt-6 text-sm text-black/35 uppercase tracking-[0.2em]">
-              GitHub
-            </p>
-
-            <h3 className="mt-2 text-xl">
-              github.com/abdullahrobith
-            </h3>
-
-            <p className="mt-3 text-black/45 text-sm">
-              Explore my coding projects and repositories.
-            </p>
-          </a>
-
-          {/* Location */}
-          <div className="bg-white rounded-[28px] p-7 border border-black/5">
-            <div className="w-12 h-12 rounded-2xl bg-[#f4f1ea] flex items-center justify-center text-xl">
-              ⌂
-            </div>
-
-            <p className="mt-6 text-sm text-black/35 uppercase tracking-[0.2em]">
-              Location
-            </p>
-
-            <h3 className="mt-2 text-xl">
-              Tegal, Jawa Tengah
-            </h3>
-
-            <p className="mt-3 text-black/45 text-sm">
-              Available for internship and collaboration opportunities.
-            </p>
           </div>
         </div>
-      </section>
-
-      {/* Footer */}
-      <footer className="max-w-6xl mx-auto px-6 py-10 border-t border-black/5 text-sm text-black/35">
-        ©Abdullah Robithul Hasan
       </footer>
       {selectedProject && (
         <div className="fixed inset-0 bg-black/60 z-[999] flex items-center justify-center p-4">
